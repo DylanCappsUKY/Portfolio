@@ -1,0 +1,37 @@
+# -- Main Menu --
+# The main menu is displayed in the header at the top of the page.
+
+[[main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 5
+
+[[main]]
+  name = "About"
+  pageRef = "about"
+  weight = 10
+
+[[main]]
+  name = "Projects"
+  pageRef = "projects"
+  weight = 20
+
+# -- Footer Menu --
+# The footer menu is displayed at the bottom of the page, just before
+# the copyright notice.
+
+[[footer]]
+  name = "Personal Email: Dylancapps2004@gmail.com"
+  url = "mailto:Dylancapps2004@gmail.com"
+  weight = 10
+
+[[footer]]
+  name = "School Email: Dylancapps2004@uky.edu"
+  url = "mailto:Dylancapps2004@uky.edu"
+  weight = 20
+
+[[footer]]
+  name = "Phone Number: 270.556.9221"
+  url = "tel:+12705569221"
+  weight = 30
+
