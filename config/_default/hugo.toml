@@ -3,7 +3,7 @@
 # https://blowfish.page/docs/getting-started/
 
 theme = "blowfish" # UNCOMMENT THIS LINE
-baseURL = "https://dylancapps.com/"
+baseURL = "https://dylancappsuky.github.io/Portfolio/"
 defaultContentLanguage = "en"
 title = "Dylan Capps"
 
